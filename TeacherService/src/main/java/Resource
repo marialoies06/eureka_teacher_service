@@ -1,0 +1,27 @@
+3. Test Teacher Service
+Create Teacher:
+bashPOST http://localhost:8082/api/teachers
+Content-Type: application/json
+
+{
+  "firstName": "Sarah",
+  "lastName": "Johnson",
+  "email": "sarah.j@school.com",
+  "phone": "9876543210",
+  "subject": "Mathematics",
+  "qualification": "M.Sc Mathematics",
+  "experience": 10,
+  "active": true,
+  "studentIds": [1, 2]
+}
+Get Teacher with Students (Inter-Service Call):
+bashGET http://localhost:8082/api/teachers/1/with-students
+Assign Student to Teacher:
+bashPOST http://localhost:8082/api/teachers/1/students/3
+Remove Student from Teacher:
+bashDELETE http://localhost:8082/api/teachers/1/students/3
+```
+
+### 4. Check Eureka Dashboard
+```
+http://localhost:8761

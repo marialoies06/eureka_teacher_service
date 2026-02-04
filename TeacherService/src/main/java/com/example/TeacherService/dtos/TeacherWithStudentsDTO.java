@@ -1,0 +1,18 @@
+package com.example.TeacherService.dtos;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.util.List;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class TeacherWithStudentsDTO {
+    private Long teacherId;
+    private String name;
+    private String email;
+    private String subject;
+    private List<StudentDTO> students;
+}
